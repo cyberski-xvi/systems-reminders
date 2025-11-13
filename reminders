@@ -1,0 +1,26 @@
+How to Fix and Format Your USB Again
+To restore the USB key to a usable state in Windows:
+
+Use Disk Management or Diskpart (admin tools) to fully clean the USB and create a new partition:
+
+Open Command Prompt as Admin.
+
+Type diskpart, hit enter.
+
+list disk
+
+select disk X (replace X with the number for your USB drive)
+
+clean
+
+create partition primary
+
+format fs=fat32 quick
+
+assign
+
+exit
+
+
+
+-----------------------------------------------------------------------------------------------------------
